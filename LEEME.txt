@@ -1,0 +1,26 @@
+ESENCIA TEXTIL - TIENDA VIRTUAL
+
+CÓMO ABRIR
+1. Descomprime el archivo ZIP completo.
+2. Abre la carpeta Esencia_Textil_Tienda_Profesional.
+3. Haz doble clic en index.html para abrirlo con Google Chrome, Edge o Firefox.
+
+FOTOGRAFÍAS
+- Incluye 12 fotografías de moda femenina generadas para esta tienda y guardadas dentro de la carpeta images.
+- El banner principal, la sección editorial y las galerías del catálogo usan imágenes locales.
+- Cada uno de los 12 productos tiene una galería de 3 fotografías; usa las flechas o puntos para cambiar.
+- Las fotografías locales aparecen sin depender de Unsplash ni de conexión a Internet.
+
+FUNCIONES
+- Filtros por vestidos, blusas, pantalones, faldas y conjuntos.
+- Bolsa de compras de demostración.
+- Botón para abrir WhatsApp Web. No se configura ningún número telefónico.
+- Los precios y productos son de demostración.
+
+
+ACTUALIZACIÓN FINAL
+- Portada con tres modelos femeninas y estilos distintos.
+- Catálogo con 12 prendas y una fotografía diferente por producto, evitando repetir el mismo look en varias tarjetas.
+- Se agregó el módulo Iniciar sesión / Registrarme.
+- El registro es solo demostrativo y guarda datos en el navegador (localStorage); no es un sistema seguro ni usa base de datos o servidor. Para una tienda real se debe implementar autenticación en backend y contraseñas cifradas.
+- WhatsApp abre https://web.whatsapp.com/ sin configurar número.
